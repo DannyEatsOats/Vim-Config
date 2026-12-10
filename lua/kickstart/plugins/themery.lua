@@ -30,6 +30,8 @@ return {
 
     -- other themes you want installed
     local other_themes = {
+      'halloween',
+      'vague',
       'terafox',
       'darkvoid',
       'catppuccin',

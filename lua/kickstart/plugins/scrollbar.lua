@@ -6,7 +6,10 @@ return {
   },
   config = function()
     require('gitsigns').setup()
-    require('scrollbar').setup()
-    require('scrollbar.handlers.gitsigns').setup()
+    require('scrollbar').setup({
+      providers = {
+        gitsigns = true,
+      },
+    })
   end,
 }
